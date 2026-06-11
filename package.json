@@ -1,0 +1,24 @@
+{
+  "name": "@agentic-reviewer/core",
+  "version": "1.0.0",
+  "description": "An autonomous, self-hosted, ReAct-style AI code review engine.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "scripts"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "postinstall": "node scripts/install.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.1",
+    "typescript": "~5.3.3"
+  }
+}
